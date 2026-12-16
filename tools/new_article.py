@@ -90,7 +90,7 @@ def main():
                     "worksFor": {"@id": f"{BASE}/#organization"}},
          "publisher": {"@type": "Organization", "@id": f"{BASE}/#organization", "name": "ClearCell Power",
                        "logo": {"@type": "ImageObject", "url": f"{BASE}/clearcell-logo.png"}},
-         "mainEntityOfPage": url, "image": f"{BASE}/clearcell-logo.png", "keywords": spec["keywords"]},
+         "mainEntityOfPage": url, "image": f"{BASE}/og-image.png", "keywords": spec["keywords"]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{BASE}/"},
             {"@type": "ListItem", "position": 2, "name": "Insights", "item": f"{BASE}/insights"},
