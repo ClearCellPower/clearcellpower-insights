@@ -26,7 +26,13 @@ copy() {
 }
 copy "$SRC/sitemap.xml" "$WEB/sitemap.xml"
 copy "$SRC/llms.txt" "$WEB/llms.txt"
+# Plain list file, not "< <(find ...)": /dev/fd is not available to cron on this host.
+LIST=$BASE/files.txt
+find "$SRC/insights" -type f -name 'index.html' > "$LIST"
+if [ ! -s "$LIST" ]; then
+  echo "$(date -u +%FT%TZ) could not list Insights pages" > "$LOG"; exit 1
+fi
 while IFS= read -r f; do
   copy "$f" "$WEB/${f#$SRC/}"
-done < <(find "$SRC/insights" -type f -name 'index.html')
+done < "$LIST"
 echo "$(date -u +%FT%TZ) ok, files changed: $changed" > "$LOG"
