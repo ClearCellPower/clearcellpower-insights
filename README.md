@@ -12,6 +12,9 @@ files here, never directly on the server.
 `site/certifications/index.html` is kept here for reference only. `deploy/sync.sh` does not copy it, so
 upload changes to it by hand in cPanel (`public_html/certifications/index.html`).
 
+Every page carries the Google Analytics tag (G-1QXH367SZR) just before `</head>`. New articles inherit it from
+the article template. Main-site pages are edited in cPanel and need the same tag.
+
 ## Publishing a new article
 
 1. Write a JSON spec (see the docstring in `tools/new_article.py` for the fields).
