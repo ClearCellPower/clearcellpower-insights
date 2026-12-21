@@ -9,6 +9,9 @@ this repository and copies only those files to the live site, so whatever is on 
 within about 15 minutes. Because the sync overwrites `sitemap.xml` and `llms.txt`, edit those two
 files here, never directly on the server.
 
+`site/certifications/index.html` is kept here for reference only. `deploy/sync.sh` does not copy it, so
+upload changes to it by hand in cPanel (`public_html/certifications/index.html`).
+
 ## Publishing a new article
 
 1. Write a JSON spec (see the docstring in `tools/new_article.py` for the fields).
