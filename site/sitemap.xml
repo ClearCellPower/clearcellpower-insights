@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://clearcellpower.com/insights</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -136,6 +136,12 @@
     <loc>https://clearcellpower.com/certifications</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://clearcellpower.com/insights/air-permits-for-onsite-power</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 </urlset>
