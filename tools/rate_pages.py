@@ -39,6 +39,10 @@ def pct(v): return "about the same" if abs(v) < .5 else f"{'up' if v > 0 else 'd
 def sign(v): return "0%" if abs(v) < .5 else f"{'+' if v > 0 else '−'}{abs(v):.0f}%"
 def words(a): return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " and " + a[-1]
 def day(s): return datetime.date.fromisoformat(s).strftime("%B %-d, %Y")
+# each March the figures start over at one month, so "from January to October 2026, against the same months" becomes "in January 2027, against the same month"
+many = lambda d: " to " in d["power_period"]
+def when(d): return ("from " if many(d) else "in ") + d["power_period"]
+def same(d): return "the same months" if many(d) else "the same month"
 
 
 def data():
@@ -164,11 +168,11 @@ def hub(d, S, by, notes):
     top48 = max(low48, key=lambda r: r["com"]); link = lambda r: f'<a href="{FOLDER}/{notes[r["st"]]["slug"]}">{e(r["name"])}</a>' if r["st"] in notes else e(r["name"])
     tiles = "".join(f'<a href="{FOLDER + "/" + notes[c]["slug"] if c in notes else "#" + c.lower()}" class="s{step(by[c]["com"])}" style="grid-column:{x};grid-row:{y}" data-c="{by[c]["com"]}" data-i="{by[c]["ind"]}" aria-label="{e(by[c]["name"])}"><b>{c}</b><i>{by[c]["com"]:.1f}</i></a>' for c, x, y in (p.split() for p in POS.split(",")))
     rows = "".join(f'<tr id="{r["st"].lower()}" data-c="{r["com"]}" data-u="{r["cu"]:.2f}" data-i="{r["ind"]}" data-r="{r["rc"]}"><td>{link(r)}</td><td>{r["com"]:.2f}</td><td>{sign(r["cu"])}</td><td>{r["ind"]:.2f}</td><td>{sign(r["iu"])}</td><td>{r["rc"]}</td></tr>' for r in S)
-    items = [("What is the average commercial electricity rate in the U.S.?", f"{c2(us['com'])} a kilowatt-hour for {per}, {pct(us['cu'])} from the same months of {d['power_prev']}. The industrial average is {c2(us['ind'])}, {pct(us['iu'])}."),
+    items = [("What is the average commercial electricity rate in the U.S.?", f"{c2(us['com'])} a kilowatt-hour for {per}, {pct(us['cu'])} from {same(d)} of {d['power_prev']}. The industrial average is {c2(us['ind'])}, {pct(us['iu'])}."),
         ("Which state has the highest commercial electricity rate?", f"{hi[0]['name']}, at {c2(hi[0]['com'])}. In the lower 48 it's {top48['name']}, at {c2(top48['com'])}."),
         ("Which state has the cheapest commercial electricity?", f"{lo[0]['name']}, at {c2(lo[0]['com'])}, then {lo[1]['name']} at {c2(lo[1]['com'])} and {lo[2]['name']} at {c2(lo[2]['com'])}."),
         ("Which state has the cheapest industrial electricity?", f"{li[0]['name']}, at {c2(li[0]['ind'])}, then {li[1]['name']} at {c2(li[1]['ind'])} and {li[2]['name']} at {c2(li[2]['ind'])}."),
-        ("Where are business electricity prices rising fastest?", f"In the lower 48, {words([r['name'] for r in up[:3]])}. Their commercial prices are up {up[0]['cu']:.0f}%, {up[1]['cu']:.0f}% and {up[2]['cu']:.0f}% from the same months of {d['power_prev']}."),
+        ("Where are business electricity prices rising fastest?", f"In the lower 48, {words([r['name'] for r in up[:3]])}. Their commercial prices are up {up[0]['cu']:.0f}%, {up[1]['cu']:.0f}% and {up[2]['cu']:.0f}% from {same(d)} of {d['power_prev']}."),
         ("How often is this page updated?", f"Once a month, when the U.S. Energy Information Administration puts out new figures. The next ones are due {d['next_release']}.")]
     first = [k for k in notes]; names = words([f'<a href="{FOLDER}/{notes[k]["slug"]}">{by[k]["name"]}</a>' for k in first])
     main = f"""<main class="rt"><style>{CSS}</style>
@@ -177,7 +181,7 @@ def hub(d, S, by, notes):
 <dl class="key num"><div><dd class="big">{c2(us["com"])}</dd><dt>U.S. commercial average, {pct(us["cu"])} in a year</dt></div><div><dd class="big">{c2(us["ind"])}</dd><dt>U.S. industrial average, {pct(us["iu"])} in a year</dt></div></dl></div>
 <div><div class="map num" role="group" aria-label="Map of the 50 states">{tiles}</div>
 <div class="cap"><div class="seg" role="group" aria-label="Which price"><button type="button" data-map="c" aria-pressed="true">Commercial</button><button type="button" data-map="i" aria-pressed="false">Industrial</button></div><div class="ramp num"><span>Under {STEPS[0]}¢</span>{"".join(f'<i class="s{i}"></i>' for i in range(6))}<span>{STEPS[-1]}¢ and up</span></div><p id="mapsay">Average commercial price, cents per kilowatt-hour.</p></div></div></div></section>
-<section class="light"><div class="w"><h2>{words([r["name"] for r in up[:3]])} lead the climb in the lower 48</h2><p class="sub">Commercial prices, {per}, against the same months of {d["power_prev"]}.</p>
+<section class="light"><div class="w"><h2>{words([r["name"] for r in up[:3]])} lead the climb in the lower 48</h2><p class="sub">Commercial prices, {per}, against {same(d)} of {d["power_prev"]}.</p>
 <div class="three"><div><h3>Rising fastest, lower 48</h3>{bars(up, lambda r: r["cu"], lambda r: sign(r["cu"]))}</div><div><h3>Highest price</h3>{bars(hi, lambda r: r["com"], lambda r: c2(r["com"]))}</div><div><h3>Lowest price</h3>{bars(lo, lambda r: r["com"], lambda r: c2(r["com"]), hi[0]["com"])}</div></div></div></section>
 <section class="light" style="padding-top:0" id="states"><div class="w"><h2>All 50 states, side by side</h2><p class="sub">Commercial covers offices, stores, hospitals and data centers. Industrial covers factories. The last column is ours: where each state ranks for room to save if a building or data center made its own power on site.</p>
 <div class="seg sort" role="group" aria-label="Sort the table"><button type="button" data-sort="n" aria-pressed="true">A to Z</button><button type="button" data-sort="c" aria-pressed="false">Commercial price</button><button type="button" data-sort="u" aria-pressed="false">Rising fastest</button><button type="button" data-sort="i" aria-pressed="false">Industrial price</button><button type="button" data-sort="r" aria-pressed="false">Room to save</button></div>
@@ -186,7 +190,7 @@ def hub(d, S, by, notes):
 <section class="part"><div class="w"><h2>The rules change at the state line too</h2><div><p>What a big new load has to sign, and what it takes to get your own plant approved, depends on the state. We've written up {names} so far, with the sources. More are on the way.</p></div></div></section>
 <section class="go"><div class="w"><div><h2>What would your own plant take?</h2><p>Type your address or pick a state. You'll see the power plant, the ground it needs and where the state ranks. It's free.</p><a class="btn" href="/site-check">Check your site</a></div><dl class="num"><div><dd class="big">{sorted(S, key=lambda r: r["rc"])[0]["name"]}</dd><dt>has the most room to save, for buildings and data centers</dt></div><div><dd class="big">{sorted(low48, key=lambda r: r["rc"])[0]["name"]}</dd><dt>has the most in the lower 48</dt></div></dl></div></section>
 <section class="qa"><div class="w"><h2>Quick answers</h2>{qa(items)}</div></section>
-<section class="src"><div class="w"><h2>Where the numbers come from</h2><p>Prices: U.S. Energy Information Administration, <a href="{EIA_POWER}">Electric Power Monthly, Table 5.6.B</a>, released {d["power_released"]}. Average price to commercial and industrial customers, {per}, compared with the same months of {d["power_prev"]}. EIA calls its {per[-4:]} figures preliminary. The rank is ClearCell Power's, using <a href="{EIA_GAS}">EIA industrial gas prices</a> for {d["gas_period"]}.</p><p>Writing about power prices? You're welcome to use the map and the table. Please credit ClearCell Power and link to this page.</p><p>State averages, for early planning. Not a quote or a promise of savings. ClearCell Power isn't affiliated with the EIA. Last updated {day(d["updated"])}.</p></div></section>
+<section class="src"><div class="w"><h2>Where the numbers come from</h2><p>Prices: U.S. Energy Information Administration, <a href="{EIA_POWER}">Electric Power Monthly, Table 5.6.B</a>, released {d["power_released"]}. Average price to commercial and industrial customers, {per}, compared with {same(d)} of {d["power_prev"]}. EIA calls its {per[-4:]} figures preliminary. The rank is ClearCell Power's, using <a href="{EIA_GAS}">EIA industrial gas prices</a> for {d["gas_period"]}.</p><p>Writing about power prices? You're welcome to use the map and the table. Please credit ClearCell Power and link to this page.</p><p>State averages, for early planning. Not a quote or a promise of savings. ClearCell Power isn't affiliated with the EIA. Last updated {day(d["updated"])}.</p></div></section>
 {JS}</main>"""
     y = per[-4:]
     title = f"Commercial Electricity Rates by State, {y} | ClearCell Power"
@@ -199,7 +203,7 @@ def state(d, S, by, k, n):
     lo, hi = n["case_rank"]; key = n["case_on"]
     if not lo <= r[key] <= hi: sys.exit(f"STOPPED: {N} now ranks {r[key]}, so the sentence under 'case' in rate_notes.json may no longer be true. Reread it, then change case_rank.")
     how = {1: ", the fastest rise in the lower 48", 2: ", the second-fastest rise in the lower 48", 3: ", the third-fastest rise in the lower 48"}.get(pos, "") if r["cu"] > 0 else ""
-    lede = f"Businesses in {N} paid an average of {c2(r['com'])} a kilowatt-hour from {per}. That's {pct(r['cu'])} from the same months of {d['power_prev']}{how}. Factories paid {c2(r['ind'])}, {pct(r['iu'])}."
+    lede = f"Businesses in {N} paid an average of {c2(r['com'])} a kilowatt-hour {when(d)}. That's {pct(r['cu'])} from {same(d)} of {d['power_prev']}{how}. Factories paid {c2(r['ind'])}, {pct(r['iu'])}."
     group = [r] + sorted((by[c] for c in n["near"]), key=lambda x: -x["com"]); top = max(max(x["com"], x["com_prev"]) for x in group + [us]) * 1.02
     def line(x, cls, name): return f'<div class="row num {cls}"><span>{e(name)}</span><u><i style="width:{x["com"] / top * 100:.1f}%"></i><s style="left:{x["com_prev"] / top * 100:.1f}%"></s></u><b>{c2(x["com"])}</b></div>'
     chart = line(r, "me", N) + "".join(line(x, "", x["name"]) for x in group[1:]) + line(us, "us", "U.S. average")
@@ -214,7 +218,7 @@ def state(d, S, by, k, n):
 <section class="top"><div class="w"><p class="crumb"><a href="/insights">Insights</a> / <a href="{FOLDER}">Electricity rates by state</a> / {N}</p>
 <div><h1>{N} Commercial and Industrial Electricity Rates</h1><p class="lede">{lede}</p>
 <dl class="key num"><div><dd class="big">{c2(r["com"])}</dd><dt>Commercial, {pct(r["cu"])} in a year</dt></div><div><dd class="big">{c2(r["ind"])}</dd><dt>Industrial, {pct(r["iu"])} in a year</dt></div></dl></div>
-<div class="cmp"><h2>Commercial price, {N} and its neighbors</h2>{chart}<p class="note">Cents per kilowatt-hour, {per}. The white line marks the same months of {d["power_prev"]}. Compare {others}.</p></div></div></section>
+<div class="cmp"><h2>Commercial price, {N} and its neighbors</h2>{chart}<p class="note">Cents per kilowatt-hour, {per}. The white line marks {same(d)} of {d["power_prev"]}. Compare {others}.</p></div></div></section>
 {part(n["why_title"], n["why"])}{part(n["load_title"], n["load"])}{part(n["own_title"], n["own"] + ['The air permit comes first, before you order equipment. <a href="/insights/air-permits-for-onsite-power">Here\'s what to ask</a>.'])}
 <section class="go"><div class="w"><div><h2>What would a plant take on your {N} site?</h2><p>{e(n["case"])} Your own tariff and gas price can change that, so check the site, not just the state.</p><a class="btn" href="/site-check?state={k}&amp;type=datacenter&amp;mw=5">Check your {N} site</a></div>
 <dl class="num"><div><dd class="big">{nth(r["rc"])} of 50</dd><dt>{N}'s rank for room to save, buildings and data centers</dt></div><div><dd class="big">{nth(r["ri"])} of 50</dd><dt>and for factories</dt></div></dl></div></section>
