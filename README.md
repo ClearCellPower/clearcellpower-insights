@@ -30,4 +30,5 @@ Brand rules are enforced by the script: no em dashes, no banned names, no bullet
 `tools/rate_notes.json`. Every price, rank and date comes from `site/insights/site-check-prices/index.html`, so after
 `python3 tools/update_prices.py` run `python3 tools/rate_pages.py` and commit what both of them changed. A state gets a
 page only when `rate_notes.json` holds rules checked at the source for it. The share picture is `media/rates-share.jpg`,
-uploaded by hand to `/assets/rates-share.jpg`; it carries no numbers.
+uploaded by hand to `/assets/rates-share.jpg`; it carries no numbers. The script also writes the list
+of states with a page into the price file, which is where Site Check gets its links to them.

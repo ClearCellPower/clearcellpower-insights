@@ -167,5 +167,200 @@
       1,
       20
     ]
+  },
+  "CA": {
+    "slug": "california",
+    "near": [
+      "NV",
+      "AZ",
+      "OR"
+    ],
+    "checked": "2026-12-24",
+    "why_title": "Why California pays so much",
+    "why": [
+      "Wildfires are the first thing the state points to. In 2025, wildfire costs made up 25.4% of what PG&amp;E collects from electric customers, 18.3% at SDG&amp;E and 13.7% at Southern California Edison. That's tree trimming, stronger lines, burying wires and insurance.",
+      "It's been building for years. Average rates at the three big utilities rose about 9% a year from 2020 through 2025. Edison had the biggest jump in 2025, 3.4¢ a kilowatt-hour, mostly from its new rate case."
+    ],
+    "load_title": "If you're bringing a big new load",
+    "load": [
+      "There's a new law for data centers. SB 886, signed in September 2026, gives the Public Utilities Commission until January 1, 2028 to set their rates. If you sign a transmission-level connection on or after January 1, 2027, the grid upgrades you need are your cost, refunds of what you pay up front are limited, and the rate has to spell out early termination fees.",
+      "Until those rates exist, PG&amp;E's interim rule is open only to customers who agree to pay for the transmission work up front. How much of that comes back to you hasn't been decided."
+    ],
+    "own_title": "Making your own power in California",
+    "own": [
+      "A gas plant of 50 MW or more needs a license from the California Energy Commission. One of up to 100 MW can ask for an exemption if it won't do serious harm to the environment or the state's energy supply. Anything smaller goes through the city or county and the local air district.",
+      "Some small equipment is exempt from air district permits. In that case the manufacturer has to get it certified by the state's Air Resources Board before it can be sold in California. Fuel cells and microturbines are the common ones.",
+      "One catch in PG&amp;E territory: making your own power doesn't end every utility charge. You still owe some of them on the power you make, including the wildfire fund and public purpose charges, unless your plant is exempt. The exemption for new clean plants closed in 2015."
+    ],
+    "can_q": "Can a business in California generate its own power?",
+    "can_a": "Yes. A plant under 50 MW goes through the city or county and the local air district. A gas plant of 50 MW or more needs a license from the California Energy Commission, though one of up to 100 MW can ask for an exemption.",
+    "more": [
+      [
+        "What does SB 886 mean for data centers in California?",
+        "It puts the cost of transmission upgrades on the data center instead of other customers. It applies to transmission-level connections signed on or after January 1, 2027, and the Public Utilities Commission has until January 1, 2028 to set the rates."
+      ]
+    ],
+    "case": "California's grid price is high enough to put it near the top of our ranking for savings.",
+    "case_on": "rc",
+    "case_rank": [
+      1,
+      10
+    ],
+    "sources": [
+      [
+        "California Public Utilities Commission, rates fact sheet, October 28, 2026 (wildfire costs and rate trend)",
+        "https://www.cpuc.ca.gov/-/media/cpuc-website/industries-and-topics/documents/energy/electric-energy/rates-and-grc-materials/2026-rates-reports-factsheet.pdf"
+      ],
+      [
+        "California Public Utilities Commission, draft order opening the SB 886 rulemaking (data center rates and PG&E's interim rule)",
+        "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M633/K618/633618934.PDF"
+      ],
+      [
+        "California Energy Commission, power plant licensing (50 MW and 100 MW)",
+        "https://www.energy.ca.gov/programs-and-topics/topics/power-plants/power-plant-licensing"
+      ],
+      [
+        "California Air Resources Board, Distributed Generation Certification Program",
+        "https://ww2.arb.ca.gov/our-work/programs/distributed-generation-certification-program"
+      ],
+      [
+        "PG&E, Electric Schedule E-DCG (charges on power customers make themselves)",
+        "https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_SCHEDS_E-DCG.pdf"
+      ]
+    ]
+  },
+  "CT": {
+    "slug": "connecticut",
+    "near": [
+      "MA",
+      "RI",
+      "NY"
+    ],
+    "checked": "2026-12-24",
+    "why_title": "Why Connecticut's price fell",
+    "why": [
+      "Mostly, it's the public benefits charge. That's the part of the bill that pays for state energy programs and for long-term power contracts, including the ones with the Millstone and Seabrook nuclear plants. Those contracts have fixed prices, so when the market runs higher, customers get the difference back.",
+      "Since May 1, 2026 the charge has been a credit. Those rates run through April 30, 2027, and then regulators set them again."
+    ],
+    "load_title": "If you're bringing a big new load",
+    "load": [
+      "Connecticut hasn't set a separate rate for data centers the way Ohio and Virginia have. It looked at one in 2026. House Bill 5469 would have made anyone needing 50 MW or more line up new generation for all of it, plus a reserve. Anyone staying on the grid would also have had to back at least 85% of the service they asked for, for at least 10 years. The bill stopped on the House calendar in April.",
+      "If it comes back in 2027, a plant on your own site would be one way to meet it."
+    ],
+    "own_title": "Making your own power in Connecticut",
+    "own": [
+      "Fuel cells get their own route. State law tells the Connecticut Siting Council to approve one by declaratory ruling, not a full certificate, as long as it meets the state's air and water standards and the council doesn't find that it would do substantial environmental harm. Other on-site plants up to 65 MW can use the same route. A fuel cell of 250 kW or less that's made in Connecticut doesn't need a certificate at all.",
+      "The state also counts power from a fuel cell as Class I renewable, the same class as wind and solar. That doesn't open every program, though. The state's tariff for on-site renewable power now takes only sources that emit nothing, so a fuel cell running on natural gas doesn't qualify."
+    ],
+    "can_q": "Can a business in Connecticut generate its own power?",
+    "can_a": "Yes. Fuel cells, and other on-site plants up to 65 MW, can be approved by a declaratory ruling from the Connecticut Siting Council instead of a full certificate, as long as they meet state air and water standards and won't do substantial environmental harm.",
+    "more": [
+      [
+        "Is a fuel cell renewable in Connecticut?",
+        "Under state law, yes. Connecticut counts electricity from a fuel cell as Class I renewable, the same class as wind and solar. One that runs on natural gas doesn't qualify for the state's tariff for on-site renewable power, which now takes only sources that emit nothing."
+      ]
+    ],
+    "case": "Connecticut's price came down this year, and the state still ranks near the top for savings.",
+    "case_on": "rc",
+    "case_rank": [
+      1,
+      10
+    ],
+    "sources": [
+      [
+        "Connecticut Public Utilities Regulatory Authority, April 22, 2026 (rates from May 1, 2026 through April 30, 2027)",
+        "https://portal.ct.gov/pura/press-releases/2026/pura-announces-electric-rate-adjustments-to-take-effect-may-1"
+      ],
+      [
+        "Office of the Governor, September 8, 2026 (the public benefits credit)",
+        "https://portal.ct.gov/governor/news/press-releases/2026/09-2026/governor-lamont-announces-bonding-approved-for-reduction-in-public-benefit-costs"
+      ],
+      [
+        "House Bill 5469 of 2026, analysis by the Office of Legislative Research",
+        "https://www.cga.ct.gov/2026/BA/PDF/2026HB-05469-R000421-BA.PDF"
+      ],
+      [
+        "Connecticut General Statutes, section 16-50k (Siting Council and fuel cells)",
+        "https://www.cga.ct.gov/2026/sup/chap_277a.htm#sec_16-50k"
+      ],
+      [
+        "Connecticut General Statutes, section 16-1 (Class I renewable and on-site plants up to 65 MW)",
+        "https://www.cga.ct.gov/2026/sup/chap_277.htm#sec_16-1"
+      ],
+      [
+        "Connecticut General Statutes, section 16-244z (tariff for on-site renewable power)",
+        "https://www.cga.ct.gov/2026/sup/chap_283.htm#sec_16-244z"
+      ]
+    ]
+  },
+  "MA": {
+    "slug": "massachusetts",
+    "near": [
+      "NH",
+      "RI",
+      "CT",
+      "VT",
+      "NY"
+    ],
+    "checked": "2026-12-24",
+    "why_title": "Why the price went up in Massachusetts",
+    "why": [
+      "Last winter. New England makes more than half its power with natural gas, and it was a cold one. The region's wholesale power cost $6.53 billion that winter, up 45% from the one before and more than any other since 2014. Natural gas was up 31%.",
+      "A gas plant on your own site buys the same fuel. Get the winter gas price in writing before you pick the equipment."
+    ],
+    "load_title": "If you're bringing a big new load",
+    "load": [
+      "On September 8, 2026 the governor signed an order for data centers that peak above 25 MW. State agencies can't issue their permits until the project shows that it follows the state's data center framework and has a community benefits agreement.",
+      "The order also has the state write rules that make a project that size buy enough new clean power to cover its yearly use, or pay into a fund that lowers other customers' bills. The power has to qualify under the state's Clean Energy Standard, and a plant running on natural gas won't get there by itself."
+    ],
+    "own_title": "Making your own power in Massachusetts",
+    "own": [
+      "A plant of 25 MW or more needs approval from the Energy Facilities Siting Board before you build. The line used to be 100 MW, until a 2024 law brought it down. Nine of our 2.5 MW blocks stay under it.",
+      "Below that, it's the town and MassDEP, the state's environmental agency. For an engine of 50 kW or more that isn't just for emergencies, or a turbine of up to 10 MW, MassDEP gives you a choice. Certify that it meets emission limits the agency has already set, or go through a comprehensive plan approval. A fuel cell isn't an engine or a turbine, so ask early how it will treat yours."
+    ],
+    "can_q": "Can a business in Massachusetts generate its own power?",
+    "can_a": "Yes. Under 25 MW, approvals stay with the town and MassDEP, the state's environmental agency. A plant of 25 MW or more needs approval from the Energy Facilities Siting Board before construction starts.",
+    "more": [
+      [
+        "What does Massachusetts require from new data centers?",
+        "Above 25 MW of peak demand, a data center needs a community benefits agreement and has to show that it follows the state's framework before state agencies issue permits. Rules on the way will also make it buy enough new clean power to cover its yearly use, or pay into a fund for other customers. That's Executive Order 658, signed September 8, 2026."
+      ]
+    ],
+    "case": "Massachusetts pays a lot for natural gas too, and it still ranks high for savings.",
+    "case_on": "rc",
+    "case_rank": [
+      1,
+      15
+    ],
+    "sources": [
+      [
+        "ISO New England, market monitor's report on winter 2025/2026",
+        "https://isonewswire.com/?p=8671"
+      ],
+      [
+        "ISO New England, February 2026 (natural gas share of the region's power)",
+        "https://isonewswire.com/2026/03/27/monthly-wholesale-electricity-prices-and-demand-in-new-england-february-2026/"
+      ],
+      [
+        "Executive Order 658, September 8, 2026 (data centers above 25 MW)",
+        "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+      ],
+      [
+        "310 CMR 7.75 (Clean Energy Standard)",
+        "https://www.law.cornell.edu/regulations/massachusetts/310-CMR-7-75"
+      ],
+      [
+        "Massachusetts General Laws, chapter 164, section 69J1/4 (Siting Board approval)",
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter164/Section69J1~4"
+      ],
+      [
+        "Acts of 2024, chapter 239, section 56 (100 MW changed to 25)",
+        "https://malegislature.gov/Laws/SessionLaws/Acts/2024/Chapter239"
+      ],
+      [
+        "310 CMR 7.26 (engines and turbines)",
+        "https://www.law.cornell.edu/regulations/massachusetts/310-CMR-7-26"
+      ]
+    ]
   }
 }

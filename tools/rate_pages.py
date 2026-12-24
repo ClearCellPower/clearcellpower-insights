@@ -43,6 +43,7 @@ def day(s): return datetime.date.fromisoformat(s).strftime("%B %-d, %Y")
 many = lambda d: " to " in d["power_period"]
 def when(d): return ("from " if many(d) else "in ") + d["power_period"]
 def same(d): return "the same months" if many(d) else "the same month"
+def own(N): return N + ("'" if N.endswith("s") else "'s")     # Ohio's, Massachusetts'
 
 
 def data():
@@ -174,7 +175,7 @@ def hub(d, S, by, notes):
         ("Which state has the cheapest industrial electricity?", f"{li[0]['name']}, at {c2(li[0]['ind'])}, then {li[1]['name']} at {c2(li[1]['ind'])} and {li[2]['name']} at {c2(li[2]['ind'])}."),
         ("Where are business electricity prices rising fastest?", f"In the lower 48, {words([r['name'] for r in up[:3]])}. Their commercial prices are up {up[0]['cu']:.0f}%, {up[1]['cu']:.0f}% and {up[2]['cu']:.0f}% from {same(d)} of {d['power_prev']}."),
         ("How often is this page updated?", f"Once a month, when the U.S. Energy Information Administration puts out new figures. The next ones are due {d['next_release']}.")]
-    first = [k for k in notes]; names = words([f'<a href="{FOLDER}/{notes[k]["slug"]}">{by[k]["name"]}</a>' for k in first])
+    first = sorted(notes, key=lambda k: by[k]["name"]); names = words([f'<a href="{FOLDER}/{notes[k]["slug"]}">{by[k]["name"]}</a>' for k in first])
     main = f"""<main class="rt"><style>{CSS}</style>
 <section class="top"><div class="w"><p class="crumb"><a href="/insights">Insights</a> / Electricity rates by state</p>
 <div><h1>Commercial and Industrial Electricity Rates by State</h1><p class="lede">What businesses pay for grid power in all 50 states, and how far it moved in a year. These are federal averages for {per}. We refresh them when new ones come out each month.</p>
@@ -200,16 +201,17 @@ def hub(d, S, by, notes):
 
 def state(d, S, by, k, n):
     r = by[k]; us = d["us"]; per = d["power_period"]; N = r["name"]; low48 = sorted([x for x in S if x["st"] not in ("AK", "HI")], key=lambda x: -x["cu"]); pos = low48.index(r) + 1 if r in low48 else 99
-    lo, hi = n["case_rank"]; key = n["case_on"]
-    if not lo <= r[key] <= hi: sys.exit(f"STOPPED: {N} now ranks {r[key]}, so the sentence under 'case' in rate_notes.json may no longer be true. Reread it, then change case_rank.")
-    how = {1: ", the fastest rise in the lower 48", 2: ", the second-fastest rise in the lower 48", 3: ", the third-fastest rise in the lower 48"}.get(pos, "") if r["cu"] > 0 else ""
+    # one range of ranks (case_on, case_rank), or one for each kind of site when the sentence speaks about both (case_ranks)
+    for key, (lo, hi) in (n.get("case_ranks") or {n["case_on"]: n["case_rank"]}).items():
+        if not lo <= r[key] <= hi: sys.exit(f"STOPPED: {N} now ranks {r[key]} for {'factories' if key == 'ri' else 'buildings and data centers'}, so the sentence under 'case' in rate_notes.json may no longer be true. Reread it, then change {'case_ranks' if 'case_ranks' in n else 'case_rank'}.")
+    how = {1: ", the fastest rise in the lower 48", 2: ", the second-fastest rise in the lower 48", 3: ", the third-fastest rise in the lower 48"}.get(pos, "") if r["cu"] > 0 else ", the biggest drop of any state" if r["cu"] < -.5 and r["cu"] == min(x["cu"] for x in S) else ""
     lede = f"Businesses in {N} paid an average of {c2(r['com'])} a kilowatt-hour {when(d)}. That's {pct(r['cu'])} from {same(d)} of {d['power_prev']}{how}. Factories paid {c2(r['ind'])}, {pct(r['iu'])}."
     group = [r] + sorted((by[c] for c in n["near"]), key=lambda x: -x["com"]); top = max(max(x["com"], x["com_prev"]) for x in group + [us]) * 1.02
     def line(x, cls, name): return f'<div class="row num {cls}"><span>{e(name)}</span><u><i style="width:{x["com"] / top * 100:.1f}%"></i><s style="left:{x["com_prev"] / top * 100:.1f}%"></s></u><b>{c2(x["com"])}</b></div>'
     chart = line(r, "me", N) + "".join(line(x, "", x["name"]) for x in group[1:]) + line(us, "us", "U.S. average")
     vs = lambda a, b: f"The U.S. average is {c2(b)}."
     items = [(f"What is the average commercial electricity rate in {N}?", f"{c2(r['com'])} a kilowatt-hour for {per}, {pct(r['cu'])} in a year. {vs(0, us['com'])}"),
-        (f"What is the average industrial electricity rate in {N}?", f"{c2(r['ind'])} a kilowatt-hour for {per}, {pct(r['iu'])} in a year. {vs(0, us['ind'])}"), (n["can_q"], n["can_a"]),
+        (f"What is the average industrial electricity rate in {N}?", f"{c2(r['ind'])} a kilowatt-hour for {per}, {pct(r['iu'])} in a year. {vs(0, us['ind'])}"), (n["can_q"], n["can_a"]), *(tuple(x) for x in n.get("more", [])),
         (f"Is {N} a good state for on-site power?", f"On state averages it ranks {nth(r['rc'])} of 50 for room to save for buildings and data centers, and {nth(r['ri'])} for factories. Your own tariff and gas price can change that, so <a href=\"/site-check?state={k}&amp;type=datacenter&amp;mw=5\">check the site itself</a>.")]
     part = lambda t, ps: f'<section class="part"><div class="w"><h2>{e(t)}</h2><div>{"".join(f"<p>{p}</p>" for p in ps)}</div></div></section>'
     src = "".join(f'<p><a href="{e(u)}">{e(l)}</a></p>' for l, u in n["sources"])
@@ -219,15 +221,15 @@ def state(d, S, by, k, n):
 <div><h1>{N} Commercial and Industrial Electricity Rates</h1><p class="lede">{lede}</p>
 <dl class="key num"><div><dd class="big">{c2(r["com"])}</dd><dt>Commercial, {pct(r["cu"])} in a year</dt></div><div><dd class="big">{c2(r["ind"])}</dd><dt>Industrial, {pct(r["iu"])} in a year</dt></div></dl></div>
 <div class="cmp"><h2>Commercial price, {N} and its neighbors</h2>{chart}<p class="note">Cents per kilowatt-hour, {per}. The white line marks {same(d)} of {d["power_prev"]}. Compare {others}.</p></div></div></section>
-{part(n["why_title"], n["why"])}{part(n["load_title"], n["load"])}{part(n["own_title"], n["own"] + ['The air permit comes first, before you order equipment. <a href="/insights/air-permits-for-onsite-power">Here\'s what to ask</a>.'])}
+{part(n["why_title"], n["why"])}{part(n["load_title"], n["load"])}{part(n["own_title"], n["own"] + [n.get("air") or 'The air permit comes first, before you order equipment. <a href="/insights/air-permits-for-onsite-power">Here\'s what to ask</a>.'])}
 <section class="go"><div class="w"><div><h2>What would a plant take on your {N} site?</h2><p>{e(n["case"])} Your own tariff and gas price can change that, so check the site, not just the state.</p><a class="btn" href="/site-check?state={k}&amp;type=datacenter&amp;mw=5">Check your {N} site</a></div>
-<dl class="num"><div><dd class="big">{nth(r["rc"])} of 50</dd><dt>{N}'s rank for room to save, buildings and data centers</dt></div><div><dd class="big">{nth(r["ri"])} of 50</dd><dt>and for factories</dt></div></dl></div></section>
+<dl class="num"><div><dd class="big">{nth(r["rc"])} of 50</dd><dt>{own(N)} rank for room to save, buildings and data centers</dt></div><div><dd class="big">{nth(r["ri"])} of 50</dd><dt>and for factories</dt></div></dl></div></section>
 <section class="qa"><div class="w"><h2>Quick answers</h2>{qa(items)}</div></section>
 <section class="src"><div class="w"><h2>Sources</h2><p>Prices: U.S. Energy Information Administration, <a href="{EIA_POWER}">Electric Power Monthly, Table 5.6.B</a>, released {d["power_released"]}. EIA calls its {per[-4:]} figures preliminary. The rank is ClearCell Power's, using <a href="{EIA_GAS}">EIA industrial gas prices</a> for {d["gas_period"]}.</p>{src}<p>Rules checked {day(n["checked"])}. They change, so confirm them before you commit. State averages, for early planning. Not a quote, a promise of savings or legal advice.</p></div></section></main>"""
-    y = per[-4:]; move = f": {pct(r['cu']).capitalize()} in a Year" if abs(r["cu"]) >= 5 else ""
+    y = per[-4:]; move = f": {pct(r['cu']).capitalize()} in a Year" if abs(r["cu"]) >= 5 else ": Prices and Rules"
     title = f"{N} Commercial Electricity Rates, {y}{move}"
-    desc = f"{N}'s average commercial electricity rate is {c2(r['com'])} per kWh, {pct(r['cu'])} in a year. Industrial: {c2(r['ind'])}. Why it moved, and the rules for big loads and on-site power."
-    if len(desc) > 165: desc = f"{N}'s average commercial electricity rate is {c2(r['com'])} per kWh, {pct(r['cu'])} in a year. Why it moved, and the rules for big loads and on-site power."
+    desc = f"{own(N)} average commercial electricity rate is {c2(r['com'])} per kWh, {pct(r['cu'])} in a year. Industrial: {c2(r['ind'])}. Why it moved, and the rules for big loads and on-site power."
+    if len(desc) > 165: desc = f"{own(N)} average commercial electricity rate is {c2(r['com'])} per kWh, {pct(r['cu'])} in a year. Why it moved, and the rules for big loads and on-site power."
     return page(f"{FOLDER}/{n['slug']}", title, desc, f"{N} Commercial and Industrial Electricity Rates", [("Insights", "/insights"), ("Electricity rates by state", FOLDER)], items, main, d, dataset(d, f"{N} commercial and industrial electricity rates, {per}", desc, N + ", United States"))
 
 
@@ -239,7 +241,7 @@ def listings(d, urls, by, notes):
         sm = re.sub(rf"  <url>\s*<loc>{re.escape(u)}</loc>.*?</url>\n", "", sm, flags=re.S).replace("</urlset>", entry + "</urlset>")
     p.write_text(sm, encoding="utf-8")
     p = SITE / "insights/index.html"; t = p.read_text(encoding="utf-8")
-    card = f'<a class="ccp-card" href="{FOLDER}"><span>Updated monthly</span><h2>Commercial and Industrial Electricity Rates by State</h2><p>What businesses pay for grid power in all 50 states, how far it moved in a year, and the rules in the states where it jumped.</p><span>See the rates &rarr;</span></a>'
+    card = f'<a class="ccp-card" href="{FOLDER}"><span>Updated monthly</span><h2>Commercial and Industrial Electricity Rates by State</h2><p>What businesses pay for grid power in all 50 states, how far it moved in a year, and the rules for big loads and on-site plants in the states we cover.</p><span>See the rates &rarr;</span></a>'
     t = re.sub(rf'<a class="ccp-card" href="{FOLDER}">.*?</a>', "", t, flags=re.S).replace('<div class="ccp-grid">', '<div class="ccp-grid">' + card, 1); p.write_text(t, encoding="utf-8")
     p = SITE / "llms.txt"; ll = re.sub(r"\n+## Electricity rates by state\n.*?(?=\n## |\Z)", "\n", p.read_text(encoding="utf-8"), flags=re.S).rstrip("\n")
     block = f"\n\n## Electricity rates by state\n\n- [Commercial and industrial electricity rates by state]({urls[0]}): average commercial and industrial price in all 50 states for {d['power_period']}, the change from {d['power_prev']}, and a rank for on-site power. From EIA data, refreshed monthly.\n"
@@ -249,10 +251,17 @@ def listings(d, urls, by, notes):
     p.write_text(ll.replace("\n\n## Insights\n", block + "\n## Insights\n") + "\n", encoding="utf-8")
 
 
+def tell_site_check(notes):
+    """Site Check links each state's name to its page. It reads the list from the price file, so a new state needs no upload there."""
+    p = SITE / "insights/site-check-prices/index.html"; t = re.sub(r'"pages": \{[^}]*\}, ', "", p.read_text(encoding="utf-8"))
+    if t.count('"states":[') != 1: sys.exit("STOPPED: the price file changed shape")
+    p.write_text(t.replace('"states":[', '"pages": ' + json.dumps({k: n["slug"] for k, n in notes.items()}) + ', "states":['), encoding="utf-8")
+
+
 def main():
     d, S, by = data(); notes = json.loads((HERE / "rate_notes.json").read_text(encoding="utf-8"))
     urls = [hub(d, S, by, notes)] + [state(d, S, by, k, n) for k, n in notes.items()]
-    listings(d, urls, by, notes); print(*urls, sep="\n")
+    listings(d, urls, by, notes); tell_site_check(notes); print(*urls, sep="\n")
 
 
 if __name__ == "__main__":
