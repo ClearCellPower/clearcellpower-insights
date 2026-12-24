@@ -9,6 +9,13 @@
       "WV"
     ],
     "checked": "2026-12-24",
+    "watch": [
+      "House Bill 176, the data center bill, went to the governor on December 21, 2026, and he had until about January 1, 2027 to sign or veto it. If it's law, new data centers over 100 MW have to offset the power they take from the grid, the state sales tax break drops to 50%, and utilities without a data center rate have to file one within 60 days of its effective date.",
+      "Duke Energy Ohio's data center rate, commission case 26-0755-EL-ATA. The page says Duke has asked for one.",
+      "FirstEnergy had 60 days from December 16, 2026 to file how its data center customers will buy their power supply.",
+      "The manufacturers' appeal to the Ohio Supreme Court over Ohio Power's data center rate.",
+      "PJM capacity prices. The page lists June 2027 through May 2030. \"The next three years\" changes in June 2027, and again when PJM sets June 2030 through May 2031."
+    ],
     "why_title": "Why Ohio's price jumped",
     "why": [
       "Part of it is capacity. That's what PJM, the regional grid operator, pays power plants to be there when they're needed, and it ends up in what customers pay. The price went from $28.92 a megawatt-day to $269.92 in June 2025, then to $329.17 in June 2026.",
@@ -79,6 +86,11 @@
       "WV"
     ],
     "checked": "2026-12-24",
+    "watch": [
+      "The Public Service Commission's ruling on large-load rates, after hearings December 8 to 11, 2026. The page still says \"As of October\".",
+      "The 2027 session of the General Assembly, January to April.",
+      "PJM capacity prices. The page lists June 2027 through May 2030. \"The next three years\" changes in June 2027, and again when PJM sets June 2030 through May 2031."
+    ],
     "why_title": "Why Maryland's price jumped",
     "why": [
       "Part of it is capacity. That's what PJM, the regional grid operator, pays power plants to be there when they're needed, and it ends up in what customers pay. In June 2025 it went from $28.92 a megawatt-day to $269.92 across most of the region. In the Baltimore area it hit $466.35.",
@@ -139,6 +151,11 @@
       "WV"
     ],
     "checked": "2026-12-24",
+    "watch": [
+      "Dominion's second base rate step and its GS-5 rate both start January 1, 2027. \"The first one is in these numbers\" changes once EIA's figures include 2027.",
+      "The 2027 session of the General Assembly, January and February.",
+      "PJM capacity prices. The page lists June 2027 through May 2030. \"The next three years\" changes in June 2027, and again when PJM sets June 2030 through May 2031."
+    ],
     "why_title": "Why Virginia's price jumped",
     "why": [
       "Dominion Energy's new base rates come in two steps, January 1, 2026 and January 1, 2027. The first one is in these numbers.",
@@ -197,6 +214,11 @@
       "OR"
     ],
     "checked": "2026-12-24",
+    "watch": [
+      "SB 886 applies to connections signed on or after January 1, 2027. The Public Utilities Commission's data center rates are due by January 1, 2028.",
+      "PG&E's interim rule for transmission-level customers: how much of the up-front cost comes back was still undecided.",
+      "The wildfire shares and the 9% a year are 2025 figures. Use the commission's 2026 figures when they're out."
+    ],
     "why_title": "Why California pays so much",
     "why": [
       "Wildfires are the first thing the state points to. In 2025, wildfire costs made up 25.4% of what PG&amp;E collects from electric customers, 18.3% at SDG&amp;E and 13.7% at Southern California Edison. That's tree trimming, stronger lines, burying wires and insurance.",
@@ -258,6 +280,11 @@
       "NY"
     ],
     "checked": "2026-12-24",
+    "watch": [
+      "The public benefits credit and the current rates run through April 30, 2027. New ones start May 1, 2027.",
+      "The 2027 session, January to June: House Bill 5469 or another data center bill, and any change to the tariff for on-site renewable power.",
+      "\"Came down this year\" holds only while EIA shows a drop."
+    ],
     "why_title": "Why Connecticut's price fell",
     "why": [
       "Mostly, it's the public benefits charge. That's the part of the bill that pays for state energy programs and for long-term power contracts, including the ones with the Millstone and Seabrook nuclear plants. Those contracts have fixed prices, so when the market runs higher, customers get the difference back.",
@@ -324,6 +351,12 @@
       "VT"
     ],
     "checked": "2026-12-24",
+    "watch": [
+      "Changes to the data center law signed December 23, 2026 (Chapter 595) that lawmakers were expected to take up in January 2027: the freeze from 36 MW until about the end of 2027, 70% renewable by 2040 from 20 MW, no state sales tax breaks. They change the \"load\" paragraphs and the answer to \"Can you still build a data center in New York?\".",
+      "The Public Service Commission's case on who pays for the grid upgrades big loads need.",
+      "\"This winter could be easier\" covers November 2026 to March 2027.",
+      "The wholesale price averages run through October 2026. Use the full year when the grid operator publishes it."
+    ],
     "why_title": "Why New York's price went up",
     "why": [
       "Natural gas. Gas plants often set the price of power in New York, so when gas costs more, everyone's power does. The wholesale price averaged $41.81 a megawatt-hour in 2024, $74.40 in 2025 and $83.04 from January through October 2026.",
@@ -414,6 +447,11 @@
       "NY"
     ],
     "checked": "2026-12-24",
+    "watch": [
+      "The energy bill lawmakers had until January 5, 2027 to finish, which could add data center rules.",
+      "The clean power rules the state is writing under Executive Order 658.",
+      "\"Last winter\" means the winter of 2025 to 2026. ISO New England's figures for the next one come in spring 2027."
+    ],
     "why_title": "Why the price went up in Massachusetts",
     "why": [
       "Last winter. New England makes more than half its power with natural gas, and it was a cold one. The region's wholesale power cost $6.53 billion that winter, up 45% from the one before and more than any other since 2014. Natural gas was up 31%.",

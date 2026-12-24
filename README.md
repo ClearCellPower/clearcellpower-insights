@@ -32,3 +32,12 @@ Brand rules are enforced by the script: no em dashes, no banned names, no bullet
 page only when `rate_notes.json` holds rules checked at the source for it. The share picture is `media/rates-share.jpg`,
 uploaded by hand to `/assets/rates-share.jpg`; it carries no numbers. The script also writes the list
 of states with a page into the price file, which is where Site Check gets its links to them.
+
+### Monthly news check
+
+Prices refresh on their own. The rules in `tools/rate_notes.json` don't, so check the news for every state in it once a
+month, with or without new prices. Settle the state's `watch` list first. Then look for what changed since its `checked`
+date: laws on data centers and large loads, the utility commission's decisions, the capacity or wholesale price the grid
+operator sets, and siting, air permit and incentive rules for plants on a customer's own site. Confirm it at the official
+source. A bill that isn't signed isn't a law. Fix the sentence, add the source, update `watch`, and move `checked` only
+when that state's check is finished. The pages print `checked` as "Rules checked". They don't show `watch`.
