@@ -26,7 +26,7 @@ ClearCell Power is an authorized reseller of FuelCell Energy utility-scale carbo
 - [Microgrids](https://clearcellpower.com/services/microgrids): Islanded and grid-connected distributed energy systems
 - [Data Center Power](https://clearcellpower.com/services/data-center-power): 99.99% uptime onsite power for AI and hyperscale compute
 - [EV Charging Infrastructure](https://clearcellpower.com/services/ev-charging): Fleet-scale charging powered by onsite generation
-- [Site Check](https://clearcellpower.com/site-check): Free on-site power calculator by state, facility type and load, with the space and gas a plant needs and a ranking of all 50 states by power price against on-site fuel cost
+- [Site Check](https://clearcellpower.com/site-check): Free on-site power calculator: type an address to see a power plant drawn on the lot, or pick a state, facility type and load to see the ground it takes, with a ranking of all 50 states by power price against on-site fuel cost
 - [Markets](https://clearcellpower.com/markets): Industries and deployment segments served
 - [Portfolio](https://clearcellpower.com/portfolio): Representative project case studies
 - [Projects](https://clearcellpower.com/projects): Current and completed project inventory
