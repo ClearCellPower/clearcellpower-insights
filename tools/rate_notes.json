@@ -293,6 +293,96 @@
       ]
     ]
   },
+  "NY": {
+    "slug": "new-york",
+    "near": [
+      "NJ",
+      "PA",
+      "CT",
+      "MA",
+      "VT"
+    ],
+    "checked": "2026-12-24",
+    "why_title": "Why New York's price went up",
+    "why": [
+      "Natural gas. Gas plants often set the price of power in New York, so when gas costs more, everyone's power does. The wholesale price averaged $41.81 a megawatt-hour in 2024, $74.40 in 2025 and $83.04 from January through October 2026.",
+      "This winter could be easier. The state's grid operator points to a federal forecast that has the national price of natural gas 36% below last winter's from November through March."
+    ],
+    "load_title": "If you're bringing a big new load",
+    "load": [
+      "If it's a data center, start here. On December 23, 2026 the governor signed a law that freezes the state's environmental permits for new data centers of 20 MW or more for a year. In July she had drawn that line at 50 MW. The law also makes data centers of 5 MW or more get a third of their power from renewable sources by 2030 and 90% by 2040.",
+      "Those numbers are due to change. Under a deal lawmakers are expected to take up in January, the freeze would start at 36 MW and last until about the end of 2027. The renewable rule would be 70% by 2040 for data centers of 20 MW or more, which would also lose the state's sales tax breaks. Get the final text before you size anything.",
+      "The governor also wants large data centers to bring their own power or pay more to use the grid. For any big load, the Public Service Commission is still working out who pays for the grid upgrades. Local permits are separate, and some towns have set limits of their own."
+    ],
+    "own_title": "Making your own power in New York",
+    "own": [
+      "A plant of 25 MW or more needs a state siting certificate. Nine of our 2.5 MW blocks stay under that line. There's one big exception for industry: a plant of up to 200 MW on industrial land, if the power is only used for industry on that site.",
+      "New York puts natural gas fuel cells on its list of equipment that doesn't need a state air permit, unless the site already runs under a major-source permit. Small engines and turbines are on the list too. Bigger ones need a permit or a registration.",
+      "Putting up a new building? The state's all-electric law, which a federal appeals court upheld in June 2026, names fuel cell systems among its exceptions, with conditions."
+    ],
+    "air": "If it's an engine or a turbine, settle the air permit before you order. <a href=\"/insights/air-permits-for-onsite-power\">Here's what to ask</a>.",
+    "can_q": "Can a business in New York generate its own power?",
+    "can_a": "Yes. Under 25 MW, siting is a local decision. From 25 MW up you need a state certificate, unless it's a plant of up to 200 MW on industrial land that only powers the industry there. Natural gas fuel cells are on the state's list of equipment that doesn't need an air permit at most sites.",
+    "more": [
+      [
+        "Can you still build a data center in New York?",
+        "Under 20 MW, yes, with the usual state and local approvals. From 20 MW up, the state's environmental permits are frozen for a year under a law signed December 23, 2026. A deal lawmakers are expected to take up in January would move that line to 36 MW and keep the freeze on until about the end of 2027."
+      ]
+    ],
+    "case": "For a building or a smaller data center, the numbers in New York are worth a look. Factories already pay far less for grid power, so for them the case is usually time.",
+    "case_ranks": {
+      "rc": [
+        1,
+        15
+      ],
+      "ri": [
+        30,
+        50
+      ]
+    },
+    "sources": [
+      [
+        "New York Independent System Operator, Impact of National & Global Conditions on Electricity Prices in New York, December 2026",
+        "https://www.nyiso.com/-/white-paper-detailing-drivers-of-rising-electricity-prices"
+      ],
+      [
+        "Assembly Bill A11560, the Responsible Data Center Development Act, signed December 23, 2026",
+        "https://www.nysenate.gov/legislation/bills/2025/A11560"
+      ],
+      [
+        "Office of the Governor, December 24, 2026 (the agreed changes, and bringing your own power)",
+        "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+      ],
+      [
+        "FingerLakes1, December 24, 2026 (what's in force now and what still has to pass)",
+        "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/"
+      ],
+      [
+        "New York Public Service Commission, September 17, 2026 (review of large loads)",
+        "https://content.govdelivery.com/accounts/NYSDPSPO/bulletins/42b48ad"
+      ],
+      [
+        "New York Public Service Law, section 160 (25 MW)",
+        "https://www.nysenate.gov/legislation/laws/PBS/160"
+      ],
+      [
+        "New York Public Service Law, section 162 (plants on industrial land)",
+        "https://www.nysenate.gov/legislation/laws/PBS/162"
+      ],
+      [
+        "6 NYCRR 201-3.2 (equipment exempt from air permits)",
+        "https://www.law.cornell.edu/regulations/new-york/6-NYCRR-201-3.2"
+      ],
+      [
+        "New York Energy Law, section 11-104 (all-electric buildings and exceptions)",
+        "https://www.nysenate.gov/legislation/laws/ENG/11-104"
+      ],
+      [
+        "NY1, June 30, 2026 (appeals court ruling on the all-electric law)",
+        "https://ny1.com/nyc/all-boroughs/politics/2026/06/30/court-affirms-new-york-s-all-electric-buildings-mandate"
+      ]
+    ]
+  },
   "MA": {
     "slug": "massachusetts",
     "near": [

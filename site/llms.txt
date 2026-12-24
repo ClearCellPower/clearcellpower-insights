@@ -70,6 +70,7 @@ Corrections or authoritative-source requests: Info@ClearCellPower.com
 - [Virginia electricity rates](https://clearcellpower.com/insights/commercial-electricity-rates/virginia): commercial 11.30¢ (+15%), industrial 10.07¢ (+6%), why it moved, and the rules for large loads and on-site plants.
 - [California electricity rates](https://clearcellpower.com/insights/commercial-electricity-rates/california): commercial 27.41¢ (+4%), industrial 21.61¢ (+2%), why it moved, and the rules for large loads and on-site plants.
 - [Connecticut electricity rates](https://clearcellpower.com/insights/commercial-electricity-rates/connecticut): commercial 21.44¢ (−8%), industrial 17.70¢ (−4%), why it moved, and the rules for large loads and on-site plants.
+- [New York electricity rates](https://clearcellpower.com/insights/commercial-electricity-rates/new-york): commercial 22.86¢ (+8%), industrial 10.31¢ (+5%), why it moved, and the rules for large loads and on-site plants.
 - [Massachusetts electricity rates](https://clearcellpower.com/insights/commercial-electricity-rates/massachusetts): commercial 24.47¢ (+7%), industrial 19.77¢ (+4%), why it moved, and the rules for large loads and on-site plants.
 
 ## Insights
