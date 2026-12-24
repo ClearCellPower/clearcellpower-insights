@@ -12,19 +12,20 @@
     "why_title": "Why Ohio's price jumped",
     "why": [
       "Part of it is capacity. That's what PJM, the regional grid operator, pays power plants to be there when they're needed, and it ends up in what customers pay. The price went from $28.92 a megawatt-day to $269.92 in June 2025, then to $329.17 in June 2026.",
-      "It isn't going back soon. PJM has already set the next two years at $333.44 and $325.00, which runs through May 2029."
+      "It isn't going back soon. PJM has already set the next three years at $333.44, $325.00 and $337.83, which runs through May 2030. The newest, from December 22, 2026, is as high as federal rules let it go."
     ],
     "load_title": "If you're bringing a big new load",
     "load": [
-      "AEP Ohio has its own rate for new data centers over 25 MW. You pay a minimum every month, up to 85% of the capacity you sign for, whether you use it or not. The contract runs through the ramp-up, four years at most, plus eight more.",
-      "It thinned out the line. In 2024, more than 30,000 MW had asked AEP Ohio to connect. By February 2026, 5,642 MW had signed."
+      "Most of Ohio now has a separate rate for big data centers. Ohio Power, which used to be called AEP Ohio, has had one since 2025 for new ones over 25 MW. You pay a minimum every month, up to 85% of the capacity you sign for, whether you use it or not. The contract runs through the ramp-up, four years at most, plus eight more.",
+      "On December 16, 2026 the state's utility commission approved two more. FirstEnergy's three Ohio utilities start theirs on January 1, 2027: 25 MW and up, the same 85%, and ten years after the ramp-up. AES Ohio, around Dayton, set 85% and a ten-year contract. Duke Energy, around Cincinnati, has asked for one too.",
+      "The first one thinned out the line. In 2024, more than 30,000 MW had asked Ohio Power to connect. By February 2026, 5,642 MW had signed."
     ],
     "own_title": "Making your own power in Ohio",
     "own": [
       "House Bill 15, passed in 2025, widened what counts as behind-the-meter power. It used to mean mostly wind and solar on the customer's own site. Now more kinds of plants qualify, and there's some room when the plant isn't on the property or right next to it.",
       "A plant of 50 MW or more needs a certificate from the Ohio Power Siting Board. A smaller gas or fuel cell plant doesn't, though you still need the air permit and local approvals.",
       "Big ones are getting through. On November 19, 2026, the board approved two gas plants, 2,150 MW between them. Each will feed the data center next door, and neither will be connected to the grid.",
-      "One catch if you're on AEP Ohio's data center rate and run your own plant too: you need equipment that drops load the instant the plant trips."
+      "One catch if you're on Ohio Power's data center rate and run your own plant too: you need equipment that drops load the instant the plant trips."
     ],
     "can_q": "Can a business in Ohio generate its own power?",
     "can_a": "Yes. House Bill 15 widened the rules for behind-the-meter plants in 2025. A gas or fuel cell plant under 50 MW doesn't need a certificate from the Ohio Power Siting Board, but it does need an air permit and local approvals.",
@@ -35,8 +36,20 @@
         "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
       ],
       [
-        "AEP Ohio, Data Center Tariff",
+        "PJM, 2029/2030 auction release, December 22, 2026",
+        "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html"
+      ],
+      [
+        "Ohio Power (formerly AEP Ohio), Data Center Tariff",
         "https://www.aepohio.com/company/about/rates/data-center-tariff"
+      ],
+      [
+        "Ohio Capital Journal, December 23, 2026 (FirstEnergy and AES Ohio data center rates)",
+        "https://ohiocapitaljournal.com/2026/12/23/ohio-regulators-ok-two-new-data-center-tariffs/"
+      ],
+      [
+        "Akron Beacon Journal, December 17, 2026 (FirstEnergy's 25 MW line and start date)",
+        "https://finance.yahoo.com/energy/articles/firstenergy-collect-tariffs-data-centers-191155218.html"
       ],
       [
         "PUCO Chair Jenifer French, comments to the Ohio House Select Committee on Data Centers, May 27, 2026",
@@ -69,7 +82,7 @@
     "why_title": "Why Maryland's price jumped",
     "why": [
       "Part of it is capacity. That's what PJM, the regional grid operator, pays power plants to be there when they're needed, and it ends up in what customers pay. In June 2025 it went from $28.92 a megawatt-day to $269.92 across most of the region. In the Baltimore area it hit $466.35.",
-      "Since June 2026 it's been $329.17 everywhere in PJM. The next two years are already set at $333.44 and $325.00, which runs through May 2029."
+      "Since June 2026 it's been $329.17 everywhere in PJM. The next three years are already set at $333.44, $325.00 and $337.83, which runs through May 2030. The newest, from December 22, 2026, is as high as federal rules let it go."
     ],
     "load_title": "If you're bringing a big new load",
     "load": [
@@ -92,6 +105,10 @@
       [
         "PJM, 2028/2029 Base Residual Auction Report, July 14, 2026 (capacity prices by year)",
         "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+      ],
+      [
+        "PJM, 2029/2030 auction release, December 22, 2026",
+        "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html"
       ],
       [
         "Maryland Chapter 353 of 2026, Utility RELIEF Act",
@@ -125,7 +142,7 @@
     "why_title": "Why Virginia's price jumped",
     "why": [
       "Dominion Energy's new base rates come in two steps, January 1, 2026 and January 1, 2027. The first one is in these numbers.",
-      "Capacity is the other piece. That's what PJM, the regional grid operator, pays power plants to be there when they're needed. In Dominion's territory it hit $444.26 a megawatt-day in June 2025, against $269.92 in most of the region. Since June 2026 it's been $329.17 everywhere in PJM, and the next two years are already set at $333.44 and $325.00."
+      "Capacity is the other piece. That's what PJM, the regional grid operator, pays power plants to be there when they're needed. In Dominion's territory it hit $444.26 a megawatt-day in June 2025, against $269.92 in most of the region. Since June 2026 it's been $329.17 everywhere in PJM, and the next three years are already set at $333.44, $325.00 and $337.83."
     ],
     "load_title": "If you're bringing a big new load",
     "load": [
@@ -152,6 +169,10 @@
       [
         "PJM, 2028/2029 Base Residual Auction Report, July 14, 2026 (capacity prices by year)",
         "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+      ],
+      [
+        "PJM, 2029/2030 auction release, December 22, 2026",
+        "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html"
       ],
       [
         "Virginia Administrative Code 20VAC5-302-10 (plants of 5 MW or less)",
