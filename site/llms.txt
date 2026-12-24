@@ -62,6 +62,13 @@ portfolio and should be treated as stale until superseded.
 
 Corrections or authoritative-source requests: Info@ClearCellPower.com
 
+## Electricity rates by state
+
+- [Commercial and industrial electricity rates by state](https://clearcellpower.com/insights/commercial-electricity-rates): average commercial and industrial price in all 50 states for January to October 2026, the change from 2025, and a rank for on-site power. From EIA data, refreshed monthly.
+- [Ohio electricity rates](https://clearcellpower.com/insights/commercial-electricity-rates/ohio): commercial 13.46¢ (+18%), industrial 10.24¢ (+24%), why it moved, and the rules for large loads and on-site plants.
+- [Maryland electricity rates](https://clearcellpower.com/insights/commercial-electricity-rates/maryland): commercial 17.07¢ (+17%), industrial 14.80¢ (+19%), why it moved, and the rules for large loads and on-site plants.
+- [Virginia electricity rates](https://clearcellpower.com/insights/commercial-electricity-rates/virginia): commercial 11.30¢ (+15%), industrial 10.07¢ (+6%), why it moved, and the rules for large loads and on-site plants.
+
 ## Insights
 
 - [Why AI Data Centers Are Building Their Own Power Plants](https://clearcellpower.com/insights/why-ai-data-centers-are-building-their-own-power-plants): Grid connections in major markets now take four to seven years. Behind-the-meter power is how serious developers are closing the gap.

@@ -23,3 +23,11 @@ the article template. Main-site pages are edited in cPanel and need the same tag
 4. Ping IndexNow for the new URL and `/insights` (key file: `/bc9e318290016eed291347417a630497.txt`).
 
 Brand rules are enforced by the script: no em dashes, no banned names, no bullet lists. Confidential banned names go in tools/banned_private.txt, which is gitignored and must never be committed.
+
+## Electricity rates pages
+
+`site/insights/commercial-electricity-rates/` holds one page for all 50 states and one for each state in
+`tools/rate_notes.json`. Every price, rank and date comes from `site/insights/site-check-prices/index.html`, so after
+`python3 tools/update_prices.py` run `python3 tools/rate_pages.py` and commit what both of them changed. A state gets a
+page only when `rate_notes.json` holds rules checked at the source for it. The share picture is `media/rates-share.jpg`,
+uploaded by hand to `/assets/rates-share.jpg`; it carries no numbers.

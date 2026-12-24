@@ -1,0 +1,171 @@
+{
+  "OH": {
+    "slug": "ohio",
+    "near": [
+      "IN",
+      "KY",
+      "MI",
+      "PA",
+      "WV"
+    ],
+    "checked": "2026-12-24",
+    "why_title": "Why Ohio's price jumped",
+    "why": [
+      "Part of it is capacity. That's what PJM, the regional grid operator, pays power plants to be there when they're needed, and it ends up in what customers pay. The price went from $28.92 a megawatt-day to $269.92 in June 2025, then to $329.17 in June 2026.",
+      "It isn't going back soon. PJM has already set the next two years at $333.44 and $325.00, which runs through May 2029."
+    ],
+    "load_title": "If you're bringing a big new load",
+    "load": [
+      "AEP Ohio has its own rate for new data centers over 25 MW. You pay a minimum every month, up to 85% of the capacity you sign for, whether you use it or not. The contract runs through the ramp-up, four years at most, plus eight more.",
+      "It thinned out the line. In 2024, more than 30,000 MW had asked AEP Ohio to connect. By February 2026, 5,642 MW had signed."
+    ],
+    "own_title": "Making your own power in Ohio",
+    "own": [
+      "House Bill 15, passed in 2025, widened what counts as behind-the-meter power. It used to mean mostly wind and solar on the customer's own site. Now more kinds of plants qualify, and there's some room when the plant isn't on the property or right next to it.",
+      "A plant of 50 MW or more needs a certificate from the Ohio Power Siting Board. A smaller gas or fuel cell plant doesn't, though you still need the air permit and local approvals.",
+      "Big ones are getting through. On November 19, 2026, the board approved two gas plants, 2,150 MW between them. Each will feed the data center next door, and neither will be connected to the grid.",
+      "One catch if you're on AEP Ohio's data center rate and run your own plant too: you need equipment that drops load the instant the plant trips."
+    ],
+    "can_q": "Can a business in Ohio generate its own power?",
+    "can_a": "Yes. House Bill 15 widened the rules for behind-the-meter plants in 2025. A gas or fuel cell plant under 50 MW doesn't need a certificate from the Ohio Power Siting Board, but it does need an air permit and local approvals.",
+    "case": "On state averages, Ohio ranks low for savings. The case here is usually time, and a price you can plan on.",
+    "sources": [
+      [
+        "PJM, 2028/2029 Base Residual Auction Report, July 14, 2026 (capacity prices by year)",
+        "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+      ],
+      [
+        "AEP Ohio, Data Center Tariff",
+        "https://www.aepohio.com/company/about/rates/data-center-tariff"
+      ],
+      [
+        "PUCO Chair Jenifer French, comments to the Ohio House Select Committee on Data Centers, May 27, 2026",
+        "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_data_centers_1/meetings/cmte_h_data_centers_1_2026-05-27-1000_1337/submissions/pucochairfrenchcommentsbeforetheselectcommitteeondatacenters(2)05.27.2026.pdf"
+      ],
+      [
+        "Ohio Power Siting Board, 2025 annual report (50 MW threshold)",
+        "https://dam.assets.ohio.gov/image/upload/puco.ohio.gov/OPSB/OPSB_2025_annual_report_final.pdf"
+      ],
+      [
+        "Ohio Power Siting Board, decisions of November 19, 2026",
+        "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25"
+      ]
+    ],
+    "case_on": "rc",
+    "case_rank": [
+      30,
+      50
+    ]
+  },
+  "MD": {
+    "slug": "maryland",
+    "near": [
+      "DE",
+      "PA",
+      "VA",
+      "WV"
+    ],
+    "checked": "2026-12-24",
+    "why_title": "Why Maryland's price jumped",
+    "why": [
+      "Part of it is capacity. That's what PJM, the regional grid operator, pays power plants to be there when they're needed, and it ends up in what customers pay. In June 2025 it went from $28.92 a megawatt-day to $269.92 across most of the region. In the Baltimore area it hit $466.35.",
+      "Since June 2026 it's been $329.17 everywhere in PJM. The next two years are already set at $333.44 and $325.00, which runs through May 2029."
+    ],
+    "load_title": "If you're bringing a big new load",
+    "load": [
+      "Maryland used to draw the line for a large-load rate at 100 MW. The Utility RELIEF Act, signed in May 2026, moved it down to 25 MW, and the utilities had to file those rates with the Public Service Commission by September 1.",
+      "As of October, terms such as minimum bills, exit fees and collateral were still being settled at the commission. If your load is over 25 MW, get the current filing before you sign anything."
+    ],
+    "own_title": "Making your own power in Maryland",
+    "own": [
+      "A plant of up to 70 MW that's built to power its own site can skip the full state certificate, called a CPCN, as long as less than 20% of what it makes in a year goes out to the grid. So can a plant of up to 25 MW that uses at least 10% of its power on site.",
+      "Neither one is automatic. You still need the Public Service Commission's approval, through its exemption application, along with the air permit and local approvals. For scale, 25 MW is ten of our 2.5 MW blocks."
+    ],
+    "can_q": "Can a business in Maryland generate its own power?",
+    "can_a": "Yes. A plant of up to 70 MW that powers its own site can be exempt from the state's full certificate (CPCN) if less than 20% of its yearly output goes to the grid. It still needs the Public Service Commission's approval.",
+    "case": "Maryland's grid price is high, but so is its gas, so it ranks low for savings. The case here is usually time, and a price you can plan on.",
+    "sources": [
+      [
+        "PJM, 2026/2027 auction release, July 22, 2025 (Baltimore and Dominion prices)",
+        "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2025-releases/20250722-pjm-auction-procures-134311-mw-of-generation-resources-supply-responds-to-price-signal.pdf"
+      ],
+      [
+        "PJM, 2028/2029 Base Residual Auction Report, July 14, 2026 (capacity prices by year)",
+        "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+      ],
+      [
+        "Maryland Chapter 353 of 2026, Utility RELIEF Act",
+        "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf"
+      ],
+      [
+        "Mintz, How Maryland Is Meeting the Data Center Age, October 5, 2026",
+        "https://www.mintz.com/sites/default/files/media/documents/2026-10-05/AG-Watch-How-Maryland-Is-Meeting-The-Data-Center-Age_Erek-L.-Barron.pdf"
+      ],
+      [
+        "Maryland Public Service Commission, CPCN information and exemptions",
+        "https://psc.maryland.gov/regulated-utilities/electricity/cpcn/"
+      ]
+    ],
+    "case_on": "rc",
+    "case_rank": [
+      30,
+      50
+    ]
+  },
+  "VA": {
+    "slug": "virginia",
+    "near": [
+      "KY",
+      "MD",
+      "NC",
+      "TN",
+      "WV"
+    ],
+    "checked": "2026-12-24",
+    "why_title": "Why Virginia's price jumped",
+    "why": [
+      "Dominion Energy's new base rates come in two steps, January 1, 2026 and January 1, 2027. The first one is in these numbers.",
+      "Capacity is the other piece. That's what PJM, the regional grid operator, pays power plants to be there when they're needed. In Dominion's territory it hit $444.26 a megawatt-day in June 2025, against $269.92 in most of the region. Since June 2026 it's been $329.17 everywhere in PJM, and the next two years are already set at $333.44 and $325.00."
+    ],
+    "load_title": "If you're bringing a big new load",
+    "load": [
+      "From January 1, 2027, Dominion puts customers of 25 MW or more, with a load factor of at least 75%, in a rate class of their own called GS-5. New ones sign for 14 years. They pay for at least 85% of the distribution and transmission they contract for, and 60% of the generation, used or not.",
+      "There's collateral too. The state's order sets it at $1.5 million a megawatt, less up to 70% for strong credit. On 25 MW, that starts at $37.5 million."
+    ],
+    "own_title": "Making your own power in Virginia",
+    "own": [
+      "A plant of 5 MW or less doesn't need a certificate from the State Corporation Commission. You send a letter with the location, size and fuel, and you follow every other federal, state and local rule, air permit included. Two of our 2.5 MW blocks come in right at that line.",
+      "Between 5 and 50 MW there's an application to the commission, with its own list of what to file."
+    ],
+    "can_q": "Can a business in Virginia generate its own power?",
+    "can_a": "Yes. A plant of 5 MW or less can be built without a certificate from the State Corporation Commission, as long as you notify the commission and meet every other federal, state and local rule. Larger plants need the commission's approval.",
+    "case": "For a factory, the numbers in Virginia are worth a look. For a building or a data center, the case is usually time, and a price you can plan on.",
+    "sources": [
+      [
+        "Virginia State Corporation Commission, final order in PUR-2025-00058, November 25, 2025 (base rates, GS-5)",
+        "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf"
+      ],
+      [
+        "PJM, 2026/2027 auction release, July 22, 2025 (Baltimore and Dominion prices)",
+        "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2025-releases/20250722-pjm-auction-procures-134311-mw-of-generation-resources-supply-responds-to-price-signal.pdf"
+      ],
+      [
+        "PJM, 2028/2029 Base Residual Auction Report, July 14, 2026 (capacity prices by year)",
+        "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+      ],
+      [
+        "Virginia Administrative Code 20VAC5-302-10 (plants of 5 MW or less)",
+        "https://law.lis.virginia.gov/admincode/title20/agency5/chapter302/section10/"
+      ],
+      [
+        "Virginia Administrative Code 20VAC5-302-25 (plants over 5 MW, up to 50 MW)",
+        "https://law.lis.virginia.gov/admincode/title20/agency5/chapter302/section25/"
+      ]
+    ],
+    "case_on": "ri",
+    "case_rank": [
+      1,
+      20
+    ]
+  }
+}

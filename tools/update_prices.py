@@ -5,7 +5,8 @@
    python3 tools/update_prices.py --set CT grid_com=21.9 gas=8.10     type a figure in by hand
 The prices live in one file, site/insights/site-check-prices/index.html (a small unlisted page with the figures inside).
 Merging that file to main puts it live within about 15 minutes, because the web server copies Insights pages from main.
-Every number, date and ranking on the Site Check page follows it, so nothing else has to change.
+Every number, date and ranking on the Site Check page follows it, so nothing else has to change there.
+The electricity rates pages follow it too: run tools/rate_pages.py right after this to rebuild them.
 Victor sees and approves every price update before it is merged."""
 import json,re,sys,html,subprocess,datetime,os
 ELEC="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b"
@@ -41,12 +42,13 @@ def read():
     el={}
     for r in R:
         if r and r[0] in ST and len(r)>=7 and r[0] not in el: el[r[0]]=[num(c) for c in r[3:7]]   # after residential x2: commercial, last year, industrial, last year
+    us=next([num(c) for c in r[3:7]] for r in R if r and r[0]=="U.S. Total" and len(r)>=7);assert all(us),"no U.S. average in the electricity table"
     g,_=rows(GAS);years=re.findall(r'class="Series5">\s*(20\d\d)\s*<',g);gas={};assert years==sorted(years) and len(years)>=4,"the gas table has a new layout"
     for part in re.split(r'<tr class="DataRow">',g)[1:]:
         n=re.search(r'class="DataStub1">\s*(?:<B>)?([^<]+)',part);n=n and html.unescape(n.group(1)).strip()
         v=[num(html.unescape(x).strip()) for x in re.findall(r'class="(?:DataB|Current2?)">([^<]*)<',part)]
         if n in ST and n not in gas: gas[n]=v[-1] if len(v)==len(years) else None
-    return dict(month=month,year=year,released=rel and rel.group(1),next=nxt and nxt.group(1),gas_year=int(years[-1])),el,gas
+    return dict(month=month,year=year,released=rel and rel.group(1),next=nxt and nxt.group(1),gas_year=int(years[-1]),us=us),el,gas
 def main():
     old=load() if os.path.exists(OUT) else None;was={r["st"]:r for r in old["states"]} if old else {}
     if "--set" in sys.argv:
@@ -66,7 +68,7 @@ def main():
         out.append(r)
     assert len(out)==50
     d={"updated":datetime.date.today().isoformat(),"power_period":f"January to {p['month']} {p['year']}" if p["month"]!="January" else f"January {p['year']}","power_prev":str(p["year"]-1),"power_released":p["released"],"next_release":p["next"],"gas_period":str(p["gas_year"]),
-       "heat_content":1.037,"heat_rate":8028,"block_mw":2.5,"acres_per_mw_tight":round(1/33,5),"acres_per_mw_built":round(1.5/14.9,5),"states":out}
+       "heat_content":1.037,"heat_rate":8028,"block_mw":2.5,"acres_per_mw_tight":round(1/33,5),"acres_per_mw_built":round(1.5/14.9,5),"us":dict(zip(KEYS,p["us"])),"states":out}
     print(f"Electricity: {d['power_period']} (released {d['power_released']}, next {d['next_release']}). Gas: {d['gas_period']}.")
     if was:
         ch=[(r["name"],k,was[r["st"]][k],r[k]) for r in out for k in KEYS if r["st"] in was and was[r["st"]][k]!=r[k]];print(f"{len(ch)} of {50*len(KEYS)} figures changed.")
