@@ -10,7 +10,7 @@
     ],
     "checked": "2026-12-24",
     "watch": [
-      "House Bill 176, the data center bill, went to the governor on December 21, 2026, and he had until about January 1, 2027 to sign or veto it. If it's law, new data centers over 100 MW have to offset the power they take from the grid, the state sales tax break drops to 50%, and utilities without a data center rate have to file one within 60 days of its effective date.",
+      "House Bill 176, the data center bill, went to the governor on December 21, 2026, and he had until about January 1, 2027 to sign or veto it. If it's law, new data centers over 100 MW have to offset the power they take from the grid, the state sales tax break drops to 50%, and utilities without a data center rate have to file one within 60 days of its effective date. The line is 500 MW instead of 100 at former coal mines and in vacant buildings. The legislature's page showed no action by the governor on December 27, 2026.",
       "Duke Energy Ohio's data center rate, commission case 26-0755-EL-ATA. The page says Duke has asked for one.",
       "FirstEnergy had 60 days from December 16, 2026 to file how its data center customers will buy their power supply.",
       "The manufacturers' appeal to the Ohio Supreme Court over Ohio Power's data center rate.",
@@ -85,10 +85,10 @@
       "VA",
       "WV"
     ],
-    "checked": "2026-12-24",
+    "checked": "2026-12-27",
     "watch": [
-      "The Public Service Commission's ruling on large-load rates, after hearings December 8 to 11, 2026. The page still says \"As of October\".",
-      "The 2027 session of the General Assembly, January to April.",
+      "The Public Service Commission's ruling on large-load rates, docket PC72. It held hearings December 8 to 11, 2026 and asked for more comments on December 18. The page says it \"hadn't ruled as of December 27\".",
+      "The 2027 session of the General Assembly, January to April. A statewide pause on new data centers is expected to come up, and the governor said in September 2026 that he'd sign one.",
       "PJM capacity prices. The page lists June 2027 through May 2030. \"The next three years\" changes in June 2027, and again when PJM sets June 2030 through May 2031."
     ],
     "why_title": "Why Maryland's price jumped",
@@ -99,7 +99,7 @@
     "load_title": "If you're bringing a big new load",
     "load": [
       "Maryland used to draw the line for a large-load rate at 100 MW. The Utility RELIEF Act, signed in May 2026, moved it down to 25 MW, and the utilities had to file those rates with the Public Service Commission by September 1.",
-      "As of October, terms such as minimum bills, exit fees and collateral were still being settled at the commission. If your load is over 25 MW, get the current filing before you sign anything."
+      "The commission held hearings on those rates in December 2026, and on December 18 it asked for another round of comments. It hadn't ruled as of December 27, so terms such as minimum bills, exit fees and collateral could still change. If your load is over 25 MW, get the current filing before you sign anything."
     ],
     "own_title": "Making your own power in Maryland",
     "own": [
@@ -131,6 +131,10 @@
         "https://www.mintz.com/sites/default/files/media/documents/2026-10-05/AG-Watch-How-Maryland-Is-Meeting-The-Data-Center-Age_Erek-L.-Barron.pdf"
       ],
       [
+        "Maryland Public Service Commission, docket PC72, as of December 27, 2026 (December hearings and request for comments)",
+        "https://webpscxb.pscmaryland.com/DMS/pc/pc72"
+      ],
+      [
         "Maryland Public Service Commission, CPCN information and exemptions",
         "https://psc.maryland.gov/regulated-utilities/electricity/cpcn/"
       ]
@@ -150,10 +154,12 @@
       "TN",
       "WV"
     ],
-    "checked": "2026-12-24",
+    "checked": "2026-12-27",
     "watch": [
       "Dominion's second base rate step and its GS-5 rate both start January 1, 2027. \"The first one is in these numbers\" changes once EIA's figures include 2027.",
-      "The 2027 session of the General Assembly, January and February.",
+      "The 2027 session of the General Assembly, January and February, including the data center sales tax break.",
+      "The transmission rate the commission told Dominion in August 2026 to write. It would charge lines built only for big new loads straight to them. No date yet for a ruling.",
+      "The voluntary demand flexibility programs Dominion and Appalachian Power have to file by January 15, 2027, for customers of 25 MW or more with a load factor of at least 75%. Plants that emit carbon can't be used for them. The commission rules by November 30, 2027.",
       "PJM capacity prices. The page lists June 2027 through May 2030. \"The next three years\" changes in June 2027, and again when PJM sets June 2030 through May 2031."
     ],
     "why_title": "Why Virginia's price jumped",
@@ -163,13 +169,14 @@
     ],
     "load_title": "If you're bringing a big new load",
     "load": [
-      "From January 1, 2027, Dominion puts customers of 25 MW or more, with a load factor of at least 75%, in a rate class of their own called GS-5. New ones sign for 14 years. They pay for at least 85% of the distribution and transmission they contract for, and 60% of the generation, used or not.",
+      "From January 1, 2027, Dominion puts customers of 25 MW or more, with a load factor of at least 75%, in a rate class of their own called GS-5. New ones sign for 14 years. Everyone in the class pays for at least 85% of the distribution and transmission they contract for, and 60% of the generation, used or not. The state Supreme Court upheld those rules on December 23, 2026.",
       "There's collateral too. The state's order sets it at $1.5 million a megawatt, less up to 70% for strong credit. On 25 MW, that starts at $37.5 million."
     ],
     "own_title": "Making your own power in Virginia",
     "own": [
       "A plant of 5 MW or less doesn't need a certificate from the State Corporation Commission. You send a letter with the location, size and fuel, and you follow every other federal, state and local rule, air permit included. Two of our 2.5 MW blocks come in right at that line.",
-      "Between 5 and 50 MW there's an application to the commission, with its own list of what to file."
+      "Between 5 and 50 MW there's an application to the commission, with its own list of what to file. Over 5 MW, a 2026 law also has the commission require prevailing wages for the work, as far as it finds that in the public interest. Projects with a binding contract signed before July 1, 2026 are exempt.",
+      "Engines at a data center have a newer rule. On applications filed since July 1, 2026, the state can't issue the air permit unless each engine's limits are at least as low as those of a unit with Tier 4 controls, which cut nitrogen oxides, carbon monoxide and soot. The rule is written for engine-generator sets and doesn't mention fuel cells."
     ],
     "can_q": "Can a business in Virginia generate its own power?",
     "can_a": "Yes. A plant of 5 MW or less can be built without a certificate from the State Corporation Commission, as long as you notify the commission and meet every other federal, state and local rule. Larger plants need the commission's approval.",
@@ -178,6 +185,10 @@
       [
         "Virginia State Corporation Commission, final order in PUR-2025-00058, November 25, 2025 (base rates, GS-5)",
         "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf"
+      ],
+      [
+        "Supreme Court of Virginia, record no. 260277, December 23, 2026 (GS-5 upheld)",
+        "https://www.vacourts.gov/static/opinions/opnscvwp/1260277.pdf"
       ],
       [
         "PJM, 2026/2027 auction release, July 22, 2025 (Baltimore and Dominion prices)",
@@ -198,6 +209,14 @@
       [
         "Virginia Administrative Code 20VAC5-302-25 (plants over 5 MW, up to 50 MW)",
         "https://law.lis.virginia.gov/admincode/title20/agency5/chapter302/section25/"
+      ],
+      [
+        "Virginia Acts of Assembly, 2026, chapter 1123 (prevailing wages on plants over 5 MW)",
+        "https://lis.blob.core.windows.net/files/1225735.PDF"
+      ],
+      [
+        "Virginia Acts of Assembly, 2026, chapter 397 (engines at data centers)",
+        "https://lis.blob.core.windows.net/files/1217630.PDF"
       ]
     ],
     "case_on": "ri",
@@ -215,7 +234,7 @@
     ],
     "checked": "2026-12-24",
     "watch": [
-      "SB 886 applies to connections signed on or after January 1, 2027. The Public Utilities Commission's data center rates are due by January 1, 2028.",
+      "SB 886 applies to connections signed on or after January 1, 2027. The Public Utilities Commission opened the case on December 17, 2026, rulemaking R.26-12-012, and its data center rates are due by January 1, 2028.",
       "PG&E's interim rule for transmission-level customers: how much of the up-front cost comes back was still undecided.",
       "The wildfire shares and the 9% a year are 2025 figures. Use the commission's 2026 figures when they're out."
     ],
@@ -226,7 +245,7 @@
     ],
     "load_title": "If you're bringing a big new load",
     "load": [
-      "There's a new law for data centers. SB 886, signed in September 2026, gives the Public Utilities Commission until January 1, 2028 to set their rates. If you sign a transmission-level connection on or after January 1, 2027, the grid upgrades you need are your cost, refunds of what you pay up front are limited, and the rate has to spell out early termination fees.",
+      "There's a new law for data centers. SB 886, signed in September 2026, gives the Public Utilities Commission until January 1, 2028 to set their rates. The commission opened a case to carry it out on December 17, 2026. If you sign a transmission-level connection on or after January 1, 2027, the grid upgrades you need are your cost, refunds of what you pay up front are limited, and the rate has to spell out early termination fees.",
       "Until those rates exist, PG&amp;E's interim rule is open only to customers who agree to pay for the transmission work up front. How much of that comes back to you hasn't been decided."
     ],
     "own_title": "Making your own power in California",
@@ -259,6 +278,10 @@
         "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M633/K618/633618934.PDF"
       ],
       [
+        "California Public Utilities Commission, new filings, week of December 14, 2026 (SB 886 rulemaking R.26-12-012, opened December 17)",
+        "https://www.cpuc.ca.gov/news-and-updates/all-news/new-filings-week-of-december-14-2026"
+      ],
+      [
         "California Energy Commission, power plant licensing (50 MW and 100 MW)",
         "https://www.energy.ca.gov/programs-and-topics/topics/power-plants/power-plant-licensing"
       ],
@@ -282,13 +305,15 @@
     "checked": "2026-12-24",
     "watch": [
       "The public benefits credit and the current rates run through April 30, 2027. New ones start May 1, 2027.",
-      "The 2027 session, January to June: House Bill 5469 or another data center bill, and any change to the tariff for on-site renewable power.",
-      "\"Came down this year\" holds only while EIA shows a drop."
+      "The 2027 session, January to June: House Bill 5469 or another data center bill, and any change to the tariff for on-site renewable power. In December 2026 the House speaker floated a pause of five or six months on new data centers, and the governor's office said it was open to making projects supply their own power (CT Mirror, December 24, 2026). Only talk so far, so the page doesn't mention it.",
+      "\"Came down in 2026\" holds only while EIA shows a drop.",
+      "The standard supply rates filed for January 1 through June 30, 2027, 14.93¢ for homes at Eversource and 15.65¢ at United Illuminating, were pending approval on November 18, 2026. Look for the approved figures and the business rates. New ones start July 1, 2027."
     ],
     "why_title": "Why Connecticut's price fell",
     "why": [
       "Mostly, it's the public benefits charge. That's the part of the bill that pays for state energy programs and for long-term power contracts, including the ones with the Millstone and Seabrook nuclear plants. Those contracts have fixed prices, so when the market runs higher, customers get the difference back.",
-      "Since May 1, 2026 the charge has been a credit. Those rates run through April 30, 2027, and then regulators set them again."
+      "Since May 1, 2026 the charge has been a credit. Those rates run through April 30, 2027, and then regulators set them again.",
+      "The utilities' standard rates for the power itself are going the other way. For January 1 through June 30, 2027, Eversource filed one for homes that's about 18% higher than a year earlier, and United Illuminating one that's about 14% higher. If your business buys its power from the utility, check the rate for your class."
     ],
     "load_title": "If you're bringing a big new load",
     "load": [
@@ -308,7 +333,7 @@
         "Under state law, yes. Connecticut counts electricity from a fuel cell as Class I renewable, the same class as wind and solar. One that runs on natural gas doesn't qualify for the state's tariff for on-site renewable power, which now takes only sources that emit nothing."
       ]
     ],
-    "case": "Connecticut's price came down this year, and the state still ranks near the top for savings.",
+    "case": "Connecticut's price came down in 2026, and the state still ranks near the top for savings.",
     "case_on": "rc",
     "case_rank": [
       1,
@@ -322,6 +347,10 @@
       [
         "Office of the Governor, September 8, 2026 (the public benefits credit)",
         "https://portal.ct.gov/governor/news/press-releases/2026/09-2026/governor-lamont-announces-bonding-approved-for-reduction-in-public-benefit-costs"
+      ],
+      [
+        "Connecticut Office of Consumer Counsel, November 18, 2026 (standard supply rates from January 1, 2027)",
+        "https://portal.ct.gov/-/media/occ/11182026-consumer-alert-standard-service-rate-increase.pdf"
       ],
       [
         "House Bill 5469 of 2026, analysis by the Office of Legislative Research",
@@ -350,10 +379,10 @@
       "MA",
       "VT"
     ],
-    "checked": "2026-12-24",
+    "checked": "2026-12-27",
     "watch": [
       "Changes to the data center law signed December 23, 2026 (Chapter 595) that lawmakers were expected to take up in January 2027: the freeze from 36 MW until about the end of 2027, 70% renewable by 2040 from 20 MW, no state sales tax breaks. They change the \"load\" paragraphs and the answer to \"Can you still build a data center in New York?\".",
-      "The Public Service Commission's case on who pays for the grid upgrades big loads need.",
+      "The Public Service Commission's case on who pays for the grid upgrades big loads need, 26-E-0045. Still open in December 2026, with a staff paper to come.",
       "\"This winter could be easier\" covers November 2026 to March 2027.",
       "The wholesale price averages run through October 2026. Use the full year when the grid operator publishes it."
     ],
@@ -365,7 +394,7 @@
     "load_title": "If you're bringing a big new load",
     "load": [
       "If it's a data center, start here. On December 23, 2026 the governor signed a law that freezes the state's environmental permits for new data centers of 20 MW or more for a year. In July she had drawn that line at 50 MW. The law also makes data centers of 5 MW or more get a third of their power from renewable sources by 2030 and 90% by 2040.",
-      "Those numbers are due to change. Under a deal lawmakers are expected to take up in January, the freeze would start at 36 MW and last until about the end of 2027. The renewable rule would be 70% by 2040 for data centers of 20 MW or more, which would also lose the state's sales tax breaks. Get the final text before you size anything.",
+      "Those numbers are due to change. Under a deal lawmakers are expected to take up in January, the freeze would start at 36 MW and last until about the end of 2027. The renewable rule would be 70% by 2040 for data centers of 20 MW or more, which would also lose the state's sales tax breaks. The governor's office says those of 36 MW or more will also have to put at least $1 million for each megawatt they use into a fund for the communities that host them. Get the final text before you size anything.",
       "The governor also wants large data centers to bring their own power or pay more to use the grid. For any big load, the Public Service Commission is still working out who pays for the grid upgrades. Local permits are separate, and some towns have set limits of their own."
     ],
     "own_title": "Making your own power in New York",
